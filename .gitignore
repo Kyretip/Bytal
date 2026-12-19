@@ -1,0 +1,13 @@
+/target/
+/dist/
+**/*.rs.bk
+*.pdb
+*.exe
+*.zip
+*.log
+*.pgn
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+!model/bytal.bin

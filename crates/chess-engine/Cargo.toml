@@ -1,0 +1,17 @@
+[package]
+name = "bytal"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+description = "Bytal Engine — Compact, aggressive Rust UCI chess engine powered by a 197 KB Mini-NNUE"
+
+[[bin]]
+name = "bytal"
+path = "src/main.rs"
+
+[dependencies]
+chess-core = { path = "../chess-core" }
+shakmaty = "0.27"

@@ -1,0 +1,19 @@
+[workspace]
+members = [
+    "crates/chess-core",
+    "crates/chess-engine",
+]
+resolver = "2"
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+authors = ["kyretip"]
+license = "GPL-3.0-or-later"
+repository = "https://github.com/kyretip/bytal"
+readme = "README.md"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
