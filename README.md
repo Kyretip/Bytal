@@ -1,5 +1,9 @@
 # Bytal Engine
 
+<p align="center">
+  <img src="assets/bytal-logo.jpg" alt="Bytal Engine Logo" width="180" />
+</p>
+
 **Bytal Engine** is a compact, aggressive Rust UCI chess engine powered by a custom **197 KB (`197,152`-byte)** Mini-NNUE network (`model/bytal.bin`).
 
 Rather than shipping another multi-megabyte, passive, draw-seeking engine clone, Bytal Engine is built around a focused engineering goal: **fit the entire neural network comfortably inside CPU cache** to maximize single-thread throughput, tactical sharpness, and dominant, initiative-driven attacking chess.
